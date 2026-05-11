@@ -1,0 +1,56 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gray-50 text-gray-800 antialiased;
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  }
+}
+
+@layer components {
+  .card {
+    @apply bg-white rounded-2xl shadow-sm border border-gray-100 p-6 mb-6;
+  }
+
+  .card-title {
+    @apply text-base font-bold text-[#251174] border-b-2 border-[#fbae17] pb-2 mb-4;
+  }
+
+  .data-table {
+    @apply w-full text-sm;
+  }
+
+  .data-table thead tr {
+    @apply bg-[#251174] text-white;
+  }
+
+  .data-table thead th {
+    @apply px-3 py-2.5 text-left font-semibold text-xs uppercase tracking-wide;
+  }
+
+  .data-table tbody tr {
+    @apply border-b border-gray-100 transition-colors hover:bg-amber-50;
+  }
+
+  .data-table tbody td {
+    @apply px-3 py-2.5;
+  }
+
+  .tab-btn {
+    @apply px-4 py-1.5 rounded-full text-xs font-semibold border-2 border-[#251174] text-[#251174] bg-white transition-all cursor-pointer;
+  }
+
+  .tab-btn.active {
+    @apply bg-[#251174] text-white;
+  }
+
+  .badge-returning {
+    @apply inline-block px-2.5 py-0.5 rounded-full text-xs font-semibold bg-emerald-100 text-emerald-700;
+  }
+
+  .badge-new {
+    @apply inline-block px-2.5 py-0.5 rounded-full text-xs font-semibold bg-blue-100 text-blue-700;
+  }
+}
